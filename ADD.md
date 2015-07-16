@@ -1,4 +1,5 @@
-# Welcome! This is the app design document for the first app I've ever made: Petition! (name will change...)
+# Welcome! 
+This is the app design document for the first app I've ever made: Petition! (name will change...)
 
 by Catherine McMahon (cmcmahon@headroyce.org)
 
