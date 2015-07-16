@@ -1,6 +1,5 @@
-# Hello there!
-This is the App Design Document for... 
-T1 Petition
+# Hello there! Welcome to Petition! 
+
 by Catherine McMahon (cmcmahon@headroyce.org)
 
 # Objective
