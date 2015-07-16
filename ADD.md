@@ -1,4 +1,4 @@
-# Hello, this is the wiki for Petition! 
+# Hello, welcome to the Petition wiki! 
 ![](http://www.rdegges.com/images/2012/snoopy-programming.png)
 
 # Objective
