@@ -1,6 +1,5 @@
 # Hello there! Welcome to Petition! 
-
-by Catherine McMahon (cmcmahon@headroyce.org)
+![](http://www.rdegges.com/images/2012/snoopy-programming.png)
 
 # Objective
 
