@@ -14,8 +14,7 @@ Perhaps, gamification or a more social aspect (ability to follow users, their pe
 # Experience
 
 
-Apps that I'm drawing inspiration from are 
-
+Apps that I'm drawing inspiration from are: Fresco, ActOn and Amnesty.
 # Technical
 
 ### External Services
